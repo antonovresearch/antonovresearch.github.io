@@ -8,11 +8,7 @@ graduation_year: 2012
 
 affiliations:
   - name: Southern Federal University
-
-links:
-  - icon: hero/envelope
-    link: 'mailto:Benjamin.Begovic@stud.uni-regensburg.de'
-    
+  
 highlight_name: false
 website: ""
 user_groups:
