@@ -2,7 +2,7 @@
 number: 4
 title: "Base-promoted transformation of 2-C(O)R-1,8-bis(dimethylamino)naphthalenes into benzo[g]indole derivatives"
 authors:
-- Kachalkina
+- Kachalkena
 - G. S. Borodkin
 - Pozharskii
 - antonov
