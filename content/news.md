@@ -1,5 +1,6 @@
 ---
 title: News
+description: "News from the Antonov Lab at the University of Regensburg: conferences, talks, grants and editorial work."
 type: landing
 
 design:

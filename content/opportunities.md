@@ -1,5 +1,6 @@
 ---
 title: Join Our Team
+description: "Open positions in the Antonov Lab at the University of Regensburg, and how to apply to join our research in organometallic chemistry."
 type: landing
   
 sections:

@@ -1,5 +1,6 @@
 ---
 title: Funding
+description: "Research grants of the Antonov Lab, including projects funded by the DFG, the Russian Science Foundation and the Russian Foundation for Basic Research."
 type: landing
 
 design:

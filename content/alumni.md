@@ -1,5 +1,6 @@
 ---
 title: Alumni
+description: "Former members of the Antonov Lab: postdocs, PhD students and graduates from Saint Petersburg University and Southern Federal University."
 type: landing
 
 design:
