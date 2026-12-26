@@ -1,5 +1,6 @@
 ---
 title: Teaching
+description: "Courses taught by Dr. Alexander Antonov."
 type: landing
 
 design:

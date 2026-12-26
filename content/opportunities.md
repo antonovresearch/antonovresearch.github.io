@@ -1,5 +1,6 @@
 ---
 title: Join Our Team
+description: "Open positions in the Antonov Lab."
 type: landing
   
 sections:

@@ -1,5 +1,6 @@
 ---
 title: Funding
+description: "Research grants of the Antonov Lab."
 type: landing
 
 design:

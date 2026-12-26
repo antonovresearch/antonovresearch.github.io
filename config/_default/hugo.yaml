@@ -32,6 +32,7 @@ summaryLength: 30
 pagination:
   pagerSize: 10
 enableEmoji: true
+titleCaseStyle: go # keeps initials in co-author names: "D. V. Krutin", not "D. v. Krutin"
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: ["\\.ipynb$", ".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]

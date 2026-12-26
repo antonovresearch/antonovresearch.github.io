@@ -1,0 +1,10 @@
+/* Hero: the picture is darkened in content/_index.md, so its text is white in both themes */
+#about h1,
+#about p {
+  color: #fff;
+}
+
+/* Join and How to Apply cards: white text on dark green in the dark theme */
+.dark [data-block-type="cta-card"] .font-light {
+  color: #fff;
+}

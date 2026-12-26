@@ -1,5 +1,6 @@
 ---
 title: Alumni
+description: "Former members of the Antonov Lab: postdocs, PhD students and graduates."
 type: landing
 
 design:

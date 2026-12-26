@@ -1,5 +1,6 @@
 ---
 title: 'Dr. Alexander Antonov'
+description: "CV of Dr. Alexander Antonov, group leader at the University of Regensburg."
 type: landing
 
 design:

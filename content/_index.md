@@ -1,6 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ''
+description: "Antonov Lab at the University of Regensburg studies how non-covalent interactions shape the structure, synthesis and reactivity of main group organometallics."
 date: 2022-10-24
 type: landing
 
@@ -34,6 +35,8 @@ sections:
           filename: hero-bg.jpg
           size: cover
           position: center
+          filters:
+            brightness: 0.5
           #filters:
         #     brightness: 0.6
         #     contrast: 1.1
