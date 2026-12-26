@@ -18,3 +18,9 @@
   padding-top: 0;
   padding-bottom: 0;
 }
+
+/* Biography block on the homepage and CV page: no frame around the picture */
+.avatar-wrapper .avatar {
+  padding: 0;
+  border: 0;
+}
