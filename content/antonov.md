@@ -18,7 +18,7 @@ sections:
         size: lg # Options: xs, sm, md, lg (default), xl
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
-        shape: circle
+        shape: square
 
   # This pulls your standard Experience/Education from data/authors/antonov.yaml
   - block: resume-experience

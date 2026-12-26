@@ -8,3 +8,13 @@
 .dark [data-block-type="cta-card"] .font-light {
   color: #fff;
 }
+
+/* Homepage: these blocks add their own space above and below on top of the section spacing in content/_index.md */
+#research-areas > .py-16,
+#team > .py-16,
+#funding > .py-16,
+#teaching > .py-16,
+#contact > .py-12 {
+  padding-top: 0;
+  padding-bottom: 0;
+}

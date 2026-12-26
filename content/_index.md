@@ -73,7 +73,7 @@ sections:
       layout: cards
       css_class: " "
       spacing:
-        padding: ["5rem", 0, "5rem", 0]
+        padding: ["4rem", 0, "4rem", 0]
     
   - block: collection
     id: news
@@ -85,6 +85,8 @@ sections:
     design:
       view: article-grid
       columns: 2
+      spacing:
+        padding: ["4rem", 0, "4rem", 0]
     cta:
       text: See More News
       url: /news
@@ -96,7 +98,7 @@ sections:
       title: Meet Our Team
     design:
       spacing:
-        padding: ["1rem", "0", "0", "0"]
+        padding: ["4rem", "0", "0", "0"]
         margin: [0, 0, 0, 0]
    
   - block: resume-biography-3
@@ -108,7 +110,7 @@ sections:
       headings:
         about: ''
         education: ''
-        interests: ''
+        interests: 'Research Interests'
       button:
         text: Detailed CV
         url: /antonov
@@ -129,7 +131,7 @@ sections:
       # Avatar customization
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
-        shape: circle 
+        shape: square
       
   - block: team-showcase
     content:
@@ -152,7 +154,7 @@ sections:
       show_interests: true
       show_social: true
       spacing:
-        padding: ["0", "0", "5rem", "0"]
+        padding: ["0", "0", "4rem", "0"]
     
   - block: collection
     id: publications
@@ -170,7 +172,7 @@ sections:
       css_class: " "
       columns: 2
       spacing:
-        padding: ["5rem", 0, "5rem", 0]
+        padding: ["4rem", 0, "4rem", 0]
         
         
   - block: research-areas
@@ -227,7 +229,7 @@ sections:
       show_logo: true        
       css_class: " "
       spacing:
-        padding: ["5rem", 0, "5rem", 0]
+        padding: ["4rem", 0, "4rem", 0]
 
     
   - block: research-areas
@@ -263,7 +265,7 @@ sections:
       show_logo: true        
       css_class: " "
       spacing:
-        padding: ["5rem", 0, "5rem", 0]
+        padding: ["4rem", 0, "4rem", 0]
       
   - block: contact-info
     id: contact
@@ -299,7 +301,7 @@ sections:
     design:
       css_class: " "
       spacing:
-        padding: ["5rem", 0, "5rem", 0]
+        padding: ["4rem", 0, "4rem", 0]
 
   - block: cta-card
     content:
@@ -309,6 +311,8 @@ sections:
         text: View Open Positions
         url: /opportunities
     design:
+      spacing:
+        padding: ["4rem", 0, "4rem", 0]
       card:
         # Card background color (CSS class)
         css_class: "bg-primary-300 dark:bg-primary-700"
