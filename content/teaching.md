@@ -1,6 +1,6 @@
 ---
 title: Teaching
-description: "Courses taught by Dr. Alexander Antonov in organic and organometallic chemistry at Regensburg, LMU Munich, Saint Petersburg and Southern Federal University."
+description: "Courses taught by Dr. Alexander Antonov."
 type: landing
 
 design:

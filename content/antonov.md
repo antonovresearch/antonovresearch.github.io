@@ -1,6 +1,6 @@
 ---
 title: 'Dr. Alexander Antonov'
-description: "CV of Dr. Alexander Antonov, group leader at the University of Regensburg: education, positions, languages and research in organometallic chemistry."
+description: "CV of Dr. Alexander Antonov, group leader at the University of Regensburg."
 type: landing
 
 design:
