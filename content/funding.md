@@ -25,6 +25,11 @@ sections:
         Russian Foundation for Basic Research, № 20-33-70205  
         2019–2021
 
+        💰 **The development of novel BINOL-based organocatalysts**  
+        Deutscher Akademischer Austauschdienst  
+        Three-month research stay in the group of Prof. Ruth Gschwind (University of Regensburg)  
+        2020
+
         💰 **Superbasic non-nucleophilic polymeric materials based on proton sponges**  
         Russian Science Foundation, № 18-73-00020  
         2018–2020
