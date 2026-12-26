@@ -196,26 +196,6 @@ sections:
           status: finished
           gradient: from-[#00A63E] to-[#0E3921]
           icon: custom/rfbr
-    
-        - name: The development of novel BINOL-based organocatalysts
-          description: Deutscher Akademischer Austauschdienst, 2020. Three-month research stay in the group of Prof. Ruth Gschwind (University of Regensburg)
-          status: finished
-          gradient: from-[#00A63E] to-[#0E3921]
-          icon: custom/daad    
-
-
-        - name: Superbasic non-nucleophilic polymeric materials based on proton sponges
-          description: Russian Science Foundation, № 18-73-00020, 2018-2020
-          status: finished
-          gradient: from-[#00A63E] to-[#0E3921]
-          icon: custom/rsf
-
-
-        - name: Organometallic derivatives of 1,8-bis(dimethylamino)naphthalene
-          description: Russian Foundation for Basic Research, № 16-33-60030, 2016-2018
-          status: finished
-          gradient: from-[#00A63E] to-[#0E3921]
-          icon: custom/rfbr
 
       cta:
         text: See All Funding

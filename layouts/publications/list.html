@@ -1,0 +1,41 @@
+{{/* Publications page: every paper on one page, grouped by journal year.
+     The year is `Year` from the paper's front matter (the year in the citation),
+     or the year of `date` when `Year` is missing. */}}
+{{ define "main" }}
+
+<div class="max-w-prose mx-auto flex justify-center">
+  <article class="prose prose-slate lg:prose-xl dark:prose-invert">
+    <h1 class="lg:text-6xl">{{ .Title }}</h1>
+    {{ .Content }}
+  </article>
+</div>
+
+{{ $view := .Params.view | default "citation" }}
+
+{{ $years := dict }}
+{{ range .RegularPages.ByDate.Reverse }}
+  {{ $year := string (.Params.year | default (.Date.Format "2006")) }}
+  {{ $years = merge $years (dict $year (index $years $year | default slice | append .)) }}
+{{ end }}
+
+{{ $yearKeys := slice }}
+{{ range $year, $_ := $years }}
+  {{ $yearKeys = $yearKeys | append $year }}
+{{ end }}
+
+<div class="flex flex-col items-center">
+  <div class="container max-w-3xl w-full px-6 md:px-0">
+    {{ range sort $yearKeys "value" "desc" }}
+      <section class="mt-10" aria-labelledby="year-{{ . }}">
+        <h2 id="year-{{ . }}" class="text-2xl font-bold mb-4">{{ . }}</h2>
+        <div class="flex flex-col space-y-3">
+          {{ range $index, $item := sort (index $years .) "Params.number" "desc" }}
+            {{ partial "functions/render_view" (dict "page" $item "item" $item "view" $view "index" $index) }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+  </div>
+</div>
+
+{{ end }}
