@@ -6,7 +6,7 @@ authors:
 - Tupikina
 - Karpov
 - Mulloyarova
-- V. G. Bardakov 
+- Bardakov 
 
 author_notes:
 - "Corresponding author" 

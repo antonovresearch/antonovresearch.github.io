@@ -26,7 +26,7 @@ Year: 2025
 Volume: 90
 Pages: 4374-4381
 
-abstract: It has been shown that azomethines, hydrazones, and oximes derived from 2(7)-carbonyl derivatives of 1,8-bis(dimethylamino)naphthalene can undergo acid-catalyzed heterocyclization leading to a nucleophilic displacement of the 1-NMe2 group. The process is believed to be directly connected with the proton sponge nature of the substrates, in which 1-NMe2, being a poor leaving group, is preliminary activated via the formation of a chelated protonated form. A number of difficult to access derivatives of benzo[g]indazole, benzo[g]quinazoline, naphtho[2,1-d]isoxazole, and 8-dimethylamino-1-naphthol have been prepared in moderate to high yields.
+abstract: "Non-covalent interactions are a highly promising tool for the development of transition-metal-free chemospecific synthetic transformations. Here, we demonstrate the implementation of non-covalent interactions as a simple, precise, and flexible synthetic toolbox, allowing the controlled transformation of o-dimethylaminoaryloximes into nitriles and hard-to-reach nitrogen heterocycles under mild conditions. This diverse reactivity is activated via hydrogen bonding and facilitated via the “buttressing effect” of the substituents next to the NMe2 group. All transformations require only simple and easily available acids and solvents, which generally provide precise control over the direction of the reaction, allowing the selective synthesis of nitriles, fused pyrazoles, isoxazoles, and pyrroles."
 
 links:
   - type: doi

@@ -23,7 +23,7 @@ date: "2024-08-30T00:00:00Z"
 publication: Phys. Chem. Chem. Phys. 2024, 26, 24488-24497
 
 Journal: Phys. Chem. Chem. Phys. 
-Year: 2025
+Year: 2024
 Volume: 26
 Pages: 24488-24497
 

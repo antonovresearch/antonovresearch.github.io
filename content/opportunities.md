@@ -22,9 +22,9 @@ sections:
 
   - block: markdown
     content:
-      title: 'Opened Positions'
+      title: 'Open Positions'
       text: |
-        ### No opened position at the moment
+        ### No open positions at the moment
         
 
     design:

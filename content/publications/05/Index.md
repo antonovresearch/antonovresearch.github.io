@@ -22,10 +22,10 @@ author_notes:
 date: "2015-09-09T00:00:00Z"
 
 # Publication name and optional abbreviated publication name.
-publication: Dalton Trans. 2016, 44, 17756–17766
+publication: Dalton Trans. 2015, 44, 17756–17766
 
 Journal: Dalton Trans.
-Year: 2016
+Year: 2015
 Volume: 44
 Pages: 17756–17766
 

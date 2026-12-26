@@ -1,6 +1,6 @@
 ---
 title: "DFG research grant"
-summary: "Our research proposal was approved by German Research Foundation (DFG)"
+summary: "Our research proposal was approved by the German Research Foundation (DFG)"
 date: 2026-03-24
 
 # Featured image
@@ -20,6 +20,6 @@ tags:
 #   trending: true
 ---
 
-Our project "Advancing Reactivity and Selectivity of Organolithiums Reagents with Non-Covalent Interactions" was supported by DFG. Looking forward to all the interesting results we will obtain!
+Our project "Advancing Reactivity and Selectivity of Organolithium Reagents with Non-Covalent Interactions" was supported by DFG. Looking forward to all the interesting results we will obtain!
 
 

@@ -4,8 +4,8 @@ title: "peri-Interactions in 1,8-bis(dimethylamino)naphthalene ortho-ketimine ca
 authors:
 - Mikshiev 
 - Tolstoy
-- A.M. Puzik
-- S.O. Kirichenko,
+- A. M. Puzyk
+- S. O. Kirichenko
 - antonov
 
 author_notes:

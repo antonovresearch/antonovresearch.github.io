@@ -17,7 +17,7 @@ status:
 role: Group Leader
 
 affiliations:
-  - name: Regensburg University
+  - name: University of Regensburg
 
 links:
   - icon: hero/envelope
@@ -59,7 +59,7 @@ education:
     
 experience:
   - role: Researcher, Organic Chemistry
-    org: Regensburg University
+    org: University of Regensburg
     start: 2023-05-01
     
   - role: Invited Lecturer, Organic Chemistry
@@ -68,7 +68,7 @@ experience:
     end: 2025-07-31
 
   - role: Guest Researcher
-    org: Regensburg University
+    org: University of Regensburg
     start: 2023-01-01
     end: 2023-04-30   
     

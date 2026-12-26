@@ -16,7 +16,7 @@ sections:
         Physical Organometallic Chemistry
       text: |
         We are an international research group focused on the investigation of the role of non-covalent interactions in the structural features, synthetic methodology and reactivity of main group organometallics.<br><br>
-        As of now we are a subgroup of the group of Prof. Ruth Gschwind at the University of Regensburg.
+        We are currently a subgroup within the group of Prof. Ruth Gschwind at the University of Regensburg.
       primary_action:
         text: View Publications
         url: '#publications'
@@ -57,7 +57,7 @@ sections:
           gradient: from-[#00A63E] to-[#0E3921]
             
         - name: Heterocyclic Chemistry
-          description: Non-covalent interactions in synthesis and functionalisation of heterocyclic compounds
+          description: Non-covalent interactions in synthesis and functionalization of heterocyclic compounds
           icon: custom/icon_N
           gradient: from-[#0039A6] to-[#0E1A39]
 
@@ -133,7 +133,7 @@ sections:
       user_groups:
         - "Postdoctoral Researchers"
         - "PhD Students"
-        - "Undergraduate Students"
+        - "Bachelor and Master Students"
 
       author_page_urls:
         antonov: "/antonov/"
@@ -176,8 +176,8 @@ sections:
       title: Research Funding
       items:
     
-        - name: "Advancing Reactivity and Selectivity of Organolithiums Reagents with Non-Covalent Interactions"
-          description: Deutsche Forschungsgemeinschaft, № 577098559, 2026-2029
+        - name: "Advancing Reactivity and Selectivity of Organolithium Reagents with Non-Covalent Interactions"
+          description: Deutsche Forschungsgemeinschaft, № 577098559, 2026
           status: active
           gradient: from-[#00A63E] to-[#0E3921]
           icon: custom/dfg_logo
@@ -194,8 +194,8 @@ sections:
           gradient: from-[#00A63E] to-[#0E3921]
           icon: custom/rfbr
     
-        - name: The development of novel BINOL based organocatalysts
-          description: Deutscher Akademischer Austauschdienst, 2020. Three month research stay in the group of Prof. Ruth Gschwind (Regensburg University)
+        - name: The development of novel BINOL-based organocatalysts
+          description: Deutscher Akademischer Austauschdienst, 2020. Three-month research stay in the group of Prof. Ruth Gschwind (University of Regensburg)
           status: finished
           gradient: from-[#00A63E] to-[#0E3921]
           icon: custom/daad    
@@ -234,19 +234,19 @@ sections:
       subtitle: Courses Offered by Our Lab
       items:
         - name: "Organic Chemistry: Seminar" 
-          description: Bachelor (in German), Regensburg University, since 2025
+          description: Bachelor (in German), University of Regensburg, since 2025
           status: active
           icon: hero/book-open
           gradient: from-[#00A63E] to-[#0E3921]
     
         - name: "Modern Organometallic Synthesis: Lecture" 
-          description: Master (In English), Regensburg University, since 2025
+          description: Master (in English), University of Regensburg, since 2025
           status: inactive
           icon: hero/book-open
           gradient: from-[#00A63E] to-[#0E3921]
 
         - name: "New Synthetic Methods in Organic Chemistry: Lecture" 
-          description: Master (In English), Ludwig-Maximilians-Universität München, 2024 - 2025
+          description: Master (in English), Ludwig-Maximilians-Universität München, 2024 - 2025
           status: inactive
           icon: hero/book-open
           gradient: from-[#00A63E] to-[#0E3921]
