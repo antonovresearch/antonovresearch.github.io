@@ -25,8 +25,9 @@ sections:
     content:
       title: 'Open Positions'
       text: |
-        ### No open positions at the moment
-        
+        ### No open positions at the moment {.text-center}
+
+        <p class="text-center">Are you a student at the University of Regensburg? You are welcome to do your research internship (Forschungspraktikum) with us.</p>
 
     design:
       columns: '1'
