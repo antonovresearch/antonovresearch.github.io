@@ -4,7 +4,7 @@ title: "10-Dimethylamino derivatives of benzo[h]quinoline and benzo[h]quinazolin
 authors:
 - Pozharskii
 - V. A. Ozeryanskii
-- V. Y. Mikshiev
+- Mikshiev
 - antonov
 - A. V. Chernyshev
 - A. V. Metelitsa

@@ -4,10 +4,12 @@ title: "Hydrogen-bond-assisted Chalcogen Transfer Between Phosphine Selenides an
 authors:
 - D. V. Krutin
 - Tsybulin 
+- Mulloyarova
 - Tupikina 
 - Tolstoy
 - antonov
 author_notes:
+- ""
 - ""
 - ""
 - ""

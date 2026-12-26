@@ -1,6 +1,6 @@
 ---
 number: 6
-title: "Tandem synthesis of 10- dimethylaminobenzo[h]quinazolines from 2-ketimino-1,8-bis(dimethylamino)naphthalenes via nucleophilic replacement of the unactivated aromatic NMe2 group"
+title: "Tandem synthesis of 10-dimethylaminobenzo[h]quinazolines from 2-ketimino-1,8-bis(dimethylamino)naphthalenes via nucleophilic replacement of the unactivated aromatic NMe2 group"
 authors:
 - Mikshiev
 - antonov
@@ -21,7 +21,7 @@ Year: 2016
 Volume: 18
 Pages: 2872–2875
 
-abstract: "For the first time, 10-dimethylamino derivatives of benzo[h]quinoline 6 and benzo[h]quinazoline 7a–e as mixed analogues of archetypal 1,8-bis(dimethylamino)naphthalene (“proton sponge”) 1 and quino[7,8-h]quinoline 2a have been examined. Similar to 1 and 2, compounds 6 and 7 display rather high basicity, forming chelated monocations. At the same time, unexpected specifics of the protonated NMe2/—N═ systems consist of a strong shift of the NH proton to the 10-NMe2 group, contrary to the “aniline–pyridine” basicity rule. In case of 4H+, a rapid migration (in the NMR time scale) of the NH proton between two nitrogen atoms along the N–H···N hydrogen bond was registered at room temperature and frozen below −30 °C with the proton fixed on the NMe2 group. Two different approaches for classification of strong neutral nitrogen organic bases as proton sponges (kinetically inert compounds) or pseudo-proton sponges (kinetically active) are discussed. On this basis, benzoquinoline 6 was identified as staying closer to pseudo-proton sponges while 7a–e to proton sponges due to the presence in their molecules of bulky substituents in the pyrimidine ring. Other remarkable peculiarities of 6 and 7 are their yellow color and luminescence in the visible region distinguishing them from colorless 1 and 2a."
+abstract: "It has been found that 2-bromo-1,8-bis(dimethylamino)naphthalene on sequential treatment with n-BuLi and 2 equiv of the same or different aryl(hetaryl) cyanide as a result of [2 + 2 + 2] nucleophilic cascade annulation produces 10-dimethylaminobenzo[h]quinazolines, as yet unknown NMe2/–N= analogues of the proton sponge. It is even more convenient to use preliminarily prepared 2-ketimino-1,8-bis(dimethylamino)naphthalenes as starting material. The substitution of both peri-NMe2 groups furnishing quinazolino[7,8-h]quinazoline derivatives is also possible. The process is remarkable by surprisingly mild nucleophilic displacement of an unactivated aromatic NMe2 group."
 
 links:
   - type: doi

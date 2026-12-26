@@ -15,13 +15,13 @@ author_notes:
 - ""
 - ""
  
-date: "2019-10-24T00:00:00Z"
+date: "2018-11-28T00:00:00Z"
 
 # Publication name and optional abbreviated publication name.
-publication: Beilstein J. Org. Chem. 2019, 14, 2940–2948
+publication: Beilstein J. Org. Chem. 2018, 14, 2940–2948
 
-Journal: J. Org. Chem.
-Year: 2019
+Journal: Beilstein J. Org. Chem.
+Year: 2018
 Volume: 14
 Pages: 2940-2948
 

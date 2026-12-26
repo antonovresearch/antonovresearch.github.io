@@ -3,10 +3,10 @@ slug: begovic
 name_short: B. Begović
 name:
   display: Benjamin Begović
-role: Bachelor student
+role: Bachelor Student
 
 affiliations:
-  - name: Regensburg University
+  - name: University of Regensburg
 
 links:
   - icon: hero/envelope
@@ -17,4 +17,4 @@ links:
 highlight_name: false
 website: ""
 user_groups:
-  - Undergraduate Students
+  - Bachelor and Master Students

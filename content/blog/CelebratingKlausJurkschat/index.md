@@ -1,6 +1,6 @@
 ---
 title: "Special Issue of the European Journal of Inorganic Chemistry"
-summary: "Dr. Antonov serves as a guest editor for special issue of EurJIC - Celebrating Prof. Klaus Jurkschat."
+summary: "Dr. Antonov serves as a guest editor for a special issue of EurJIC - Celebrating Prof. Klaus Jurkschat."
 date: 2026-06-30
 
 # Featured image
@@ -21,7 +21,7 @@ tags:
 #   trending: true
 ---
 
-The European Journal of Inorganic Chemistry is proud to showcase a dedicated collection to celebrate the prolific and vital scientific career of Professor Klaus Jurkschat on the occasion of his upcoming 75th birthday. For this, we are partnering with our our Guest Editors: Dr. Alexander Antonov (Universität Regensburg), Prof. Jens Beckmann (Universität Bremen), Prof. Sonja Herres-Pawlis (RWTH Aachen), and Prof. Michael Mehring (Universität Chemnitz). As former mentees, colleagues and collaborators of Klaus, EurJIC and the Guest Editor team are welcoming contributions to this initiative.
+The European Journal of Inorganic Chemistry is proud to showcase a dedicated collection to celebrate the prolific and vital scientific career of Professor Klaus Jurkschat on the occasion of his upcoming 75th birthday. For this, we are partnering with our Guest Editors: Dr. Alexander Antonov (Universität Regensburg), Prof. Jens Beckmann (Universität Bremen), Prof. Sonja Herres-Pawlis (RWTH Aachen), and Prof. Michael Mehring (Universität Chemnitz). As former mentees, colleagues and collaborators of Klaus, EurJIC and the Guest Editor team are welcoming contributions to this initiative.
 
 
 ## Links

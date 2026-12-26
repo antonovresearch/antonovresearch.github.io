@@ -24,7 +24,7 @@ Year: 2025
 Volume: 31
 Pages: e202403422
 
-abstract: It has been shown that azomethines, hydrazones, and oximes derived from 2(7)-carbonyl derivatives of 1,8-bis(dimethylamino)naphthalene can undergo acid-catalyzed heterocyclization leading to a nucleophilic displacement of the 1-NMe2 group. The process is believed to be directly connected with the proton sponge nature of the substrates, in which 1-NMe2, being a poor leaving group, is preliminary activated via the formation of a chelated protonated form. A number of difficult to access derivatives of benzo[g]indazole, benzo[g]quinazoline, naphtho[2,1-d]isoxazole, and 8-dimethylamino-1-naphthol have been prepared in moderate to high yields.
+abstract: "Non-covalent interactions, including the coordination of an organolithium reagent by a directing group and the steric hindrance from substituents, play a crucial role in determining the selectivity of metalation reactions. Here, we demonstrate the effective utilization of steric interactions for flipping the lithiation of 4-dimethylaminopyridine (DMAP). Introduction of a Me3Si substituent to the position 1 of DMAP or simple complexation with t-BuLi allows selective C3-lithiation, due to the steric hindrance of a C2–H bond by the bulky moiety at the pyridine nitrogen. This simple approach creates a convenient way to achieve the selective C3-functionalization of DMAP. In contrast, the utilization of an even bulkier i-Pr3Si substituent leads to exclusive C2-functionalization due to the dispersion interactions with organometallic bases. For the first time, it is demonstrated that the i-Pr3Si moiety can serve as a directing group, providing a new type of directed ortho-metalation effect."
 
 links:
   - type: doi

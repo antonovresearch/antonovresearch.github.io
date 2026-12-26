@@ -1,6 +1,6 @@
 ---
 number: 15
-title: "How strong is hydrogen bonding to the amide nitrogen?"
+title: "How strong is hydrogen bonding to amide nitrogen?"
 authors:
 - Mikshiev
 - Pozharskii

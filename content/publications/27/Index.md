@@ -1,6 +1,6 @@
 ---
 number: 27
-title: "The role of conjugation in the halogen-lithium exchange: lithiation of 4,6,7,9-tetrabromo-1,3-dimethyl-2,3-dihydro-1H-perimidine"
+title: "The role of conjugation in the halogen-lithium exchange selectivity: lithiation of 4,6,7,9-tetrabromo-1,3-dimethyl-2,3-dihydro-1H-perimidine"
 authors:
 - Yakubenko
 - Tupikina
