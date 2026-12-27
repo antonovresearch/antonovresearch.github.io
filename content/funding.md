@@ -16,7 +16,7 @@ sections:
         ## Funding as Principal Investigator
         💰 **Advancing Reactivity and Selectivity of Organolithium Reagents with Non-Covalent Interactions**  
         Deutsche Forschungsgemeinschaft, № 577098559  
-        2026
+        2026–2029
     
         💰 **Organolithium reagents in the synthesis and functionalization of nitrogen heterocycles**  
         Russian Science Foundation, № 21-73-10040  
