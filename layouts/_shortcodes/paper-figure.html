@@ -1,0 +1,37 @@
+{{- /*
+  Picture of a paper, linked to the paper's page on this site.
+  Usage: {{< paper-figure "34" >}} shows the featured picture (graphical abstract)
+         of content/publications/34.
+  Optional: file="scheme-7.jpg" uses another picture from the paper's folder,
+            caption="..." adds a line below it (needed when a licence asks for credit).
+*/ -}}
+{{- $number := .Get "paper" | default (.Get 0) -}}
+{{- $paper := site.GetPage (printf "/publications/%s" $number) -}}
+{{- if not $paper -}}
+  {{- errorf "paper-figure: there is no publication %q (%s)" $number .Page.Path -}}
+{{- else -}}
+  {{- $image := "" -}}
+  {{- $label := "Graphical abstract" -}}
+  {{- with .Get "file" -}}
+    {{- $image = $paper.Resources.GetMatch . -}}
+    {{- $label = "Scheme from the paper" -}}
+  {{- else -}}
+    {{- $image = partial "functions/get_featured_image.html" $paper -}}
+  {{- end -}}
+  {{- if not $image -}}
+    {{- errorf "paper-figure: publication %q has no such picture (%s)" $number .Page.Path -}}
+  {{- else -}}
+    {{- /* Never shown wider than the original, so small pictures stay sharp */ -}}
+    {{- $large := $image -}}
+    {{- if gt $image.Width 1400 -}}{{- $large = $image.Resize "1400x webp" -}}{{- end -}}
+    {{- $responsive := partial "functions/process_responsive_image.html" (dict "image" $large "mode" "responsive") -}}
+<figure class="paper-figure">
+  <a href="{{ $paper.RelPermalink }}">
+    <img src="{{ $large.RelPermalink }}" srcset="{{ $responsive.srcset }}" sizes="(max-width: 768px) 90vw, 720px" width="{{ $large.Width }}" height="{{ $large.Height }}" loading="lazy" alt="{{ $label }}: {{ $paper.Title | plainify }}">
+  </a>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . | $.Page.RenderString }}</figcaption>
+  {{- end }}
+</figure>
+  {{- end -}}
+{{- end -}}

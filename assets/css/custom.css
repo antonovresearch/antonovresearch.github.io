@@ -24,3 +24,46 @@
   padding: 0;
   border: 0;
 }
+
+/* Research cards on the homepage: the whole card opens the page of the research area */
+#research-areas h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+#research-areas h3 a svg {
+  display: none; /* the theme's "opens in a new tab" icon; these links stay on the site */
+}
+
+#research-areas .group:has(h3 a:focus-visible) {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 1rem;
+}
+
+/* Pictures of papers on the research area pages: white background in both themes */
+.paper-figure > a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+}
+
+.paper-figure img {
+  margin: 0;
+}
+
+.paper-figure figcaption {
+  text-align: center;
+}
+
+.prose .paper-figure {
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+}
