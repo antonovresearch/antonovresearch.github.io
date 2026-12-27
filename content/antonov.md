@@ -27,6 +27,8 @@ sections:
     design:
       date_format: 'January 2006'
       is_education_first: true
+      spacing:
+        padding: ["6rem", 0, 0, 0]
 
   # NEW: Responsibilities in resume-experience style, but sourced from page front matter
   - block: resume-responsibilities
@@ -65,6 +67,9 @@ sections:
           description: ""
     design:
       columns: "1"
+      date_format: 'January 2006'
+      spacing:
+        padding: ["4rem", 0, "6rem", 0]
 
   - block: resume-languages
     content:
