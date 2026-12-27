@@ -8,7 +8,10 @@ role: PhD Student
 affiliations:
   - name: University of Regensburg
 
-    
+links:
+  - icon: hero/envelope
+    link: 'mailto:roman.burlutskii@chemie.uni-regensburg.de'
+
 highlight_name: false
 website: ""
 user_groups:

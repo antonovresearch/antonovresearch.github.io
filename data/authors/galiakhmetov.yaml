@@ -11,6 +11,8 @@ affiliations:
 links:
   - icon: hero/envelope
     link: 'mailto:st117534@student.spbu.ru'
+  - icon: brands/orcid
+    link: https://orcid.org/0009-0007-9435-1694
     
 highlight_name: false
 website: ""
