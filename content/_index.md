@@ -143,8 +143,9 @@ sections:
   - block: team-showcase
     content:
       user_groups:
-        - "Postdoctoral Researchers"
-        - "PhD Students"
+        # Sorted by family name; `weight: 1` in a postdoc's profile (data/authors) puts postdocs before PhD students
+        - name: "Postdocs and PhD Students"
+          sort_by: weight
         - "Bachelor and Master Students"
 
       author_page_urls:
