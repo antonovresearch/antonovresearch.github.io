@@ -20,7 +20,7 @@ sections:
 
         The same interactions can also change the type of reaction. Pyridines normally add organolithium reagents at C2 and give labile dihydropyridines that rearomatize. In 4-dialkylaminopyridines at room temperature, the size of a silyl group on the ring nitrogen decides between two other paths: with Me₃Si, alkyllithium reagents add to the ring and give stable dearomatized salts; with *i*-Pr₃Si, the addition is suppressed and the ring is lithiated instead.
 
-        Our substrates are anilines, naphthalenes and pyridines in which the substituents next to the reaction center can be varied step by step. A recurring one is 1,8-bis(dimethylamino)naphthalene, the "proton sponge", which stable in,in-conformation of NMe₂ groups provides desired steric strain. We prepare and handle the organolithium intermediates in our laboratory. Their structures in solution are studied by NMR spectroscopy and quantum chemistry together with partner groups.
+        Our substrates are anilines, naphthalenes and pyridines in which the substituents next to the reaction center can be varied step by step. A recurring one is 1,8-bis(dimethylamino)naphthalene, the "proton sponge", whose stable in,in-conformation of NMe₂ groups provides desired steric strain. We prepare and handle the organolithium intermediates in our laboratory. Their structures in solution are studied by NMR spectroscopy and quantum chemistry together with partner groups.
 
         This is the core of the group's work, and the starting point of our heterocycle syntheses, preparation of pnictine chalcogenides and substituted proton sponges.
 
