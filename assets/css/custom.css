@@ -233,12 +233,12 @@
   }
 }
 
-/* Open Positions page: the text is as wide as the green card below it (72rem, plus the side padding) */
-#join > .max-w-prose {
+/* Open Positions, Funding and Teaching pages: the text is as wide as the green card on Open Positions (72rem, plus the side padding) */
+:is(#join, #research-funding, #collaboration-funding, #teaching-activities) > .max-w-prose {
   max-width: 75rem;
 }
 
-#join .prose {
+:is(#join, #research-funding, #collaboration-funding, #teaching-activities) .prose {
   width: 100%;
   max-width: none;
 }

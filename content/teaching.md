@@ -9,6 +9,7 @@ design:
 
 sections:
   - block: markdown
+    id: teaching-activities
     content:
       title: Teaching Activities
       text: |
