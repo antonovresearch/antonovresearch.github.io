@@ -35,9 +35,9 @@ sections:
         ### Publications
 
         - **Artyom Yakubenko** published six papers with us during his bachelor studies, three of them as first author: [*Synthesis* **2020**](/publications/12/), [*Organometallics* **2021**](/publications/20/), [*Phys. Chem. Chem. Phys.* **2022**](/publications/21/), [*Organometallics* **2022**](/publications/24/), [*Org. Lett.* **2023**](/publications/26/) and [*Chem. Eur. J.* **2023**](/publications/27/). He is now a PhD student with Prof. Jose Goicoechea at Indiana University Bloomington.
-        - **Valerii Karpov** (MS 2022) published four papers with us between 2020 and 2022, one of them as first author: [*Organometallics* **2020**](/publications/16/), [*Molecules* **2020**](/publications/18/), [*Organometallics* **2021**](/publications/20/) and [*Magn. Reson. Chem.* **2022**](/publications/23/).
+        - **Valerii Karpov** (MS 2022) published four papers with us between 2020 and 2022, one of them as first author: [*Organometallics* **2020**](/publications/16/), [*Molecules* **2020**](/publications/18/), [*Organometallics* **2021**](/publications/20/) and [*Magn. Reson. Chem.* **2022**](/publications/23/). Now a PhD student with Prof. Joachim Sauer at Humboldt University of Berlin.
         - **Stepan Meshalkin** published two papers with us during his bachelor studies, one of them as first author: [*Chem. Eur. J.* **2024**](/publications/29/) and [*J. Org. Chem.* **2025**](/publications/34/). He is now a master student with Prof. Elena Tupikina at Saint Petersburg University.
-        - **Dmitrii Tolochenko** (MS 2022) is the first author of [*Org. Lett.* **2023**](/publications/26/).
+        - **Dmitrii Tolochenko** (MS 2022) is the first author of [*Org. Lett.* **2023**](/publications/26/). Now in the group of Prof. Johannes Teichert at TU Chemnitz.
         - **Benjamin Begović**, bachelor student in Regensburg, is a co-author of [*J. Org. Chem.* **2026**](/publications/38/).
         - **Maksim Kruglov**, master student, is a co-author of [*Org. Chem. Front.* **2026**](/publications/37/).
 
