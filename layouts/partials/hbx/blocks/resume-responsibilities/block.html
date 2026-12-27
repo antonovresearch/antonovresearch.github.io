@@ -29,137 +29,126 @@
 {{/* Section heading: use content.title if provided */}}
 {{ $heading := (index $content "title") | default (i18n "experience" | default "Experience") }}
 
-<section class="relative py-12">
-  <div class="mx-auto max-w-5xl px-4">
+{{/* Same date format setting as the resume-experience block */}}
+{{ $date_format := "Jan 2006" }}
+{{ with $design }}{{ with index . "date_format" }}{{ $date_format = . }}{{ end }}{{ end }}
 
-    <h2 class="mb-10 text-3xl font-bold text-gray-900 dark:text-white text-center">
-      {{ $heading }}
-    </h2>
+{{/* The markup below follows the theme's resume-experience block (blox v0.12.0), so that both sections look the same */}}
+<div class="mx-auto w-full max-w-4xl px-4 sm:px-6 lg:px-8">
 
-    {{/* Normalize items into a consistent structure */}}
-    {{ $items := slice }}
+  <h2 class="mb-10 text-3xl font-bold text-gray-900 dark:text-white text-center">{{ $heading }}</h2>
 
-    {{ range $items_raw }}
-      {{ $role := "" }}
-      {{ $org := "" }}
-      {{ $location := "" }}
-      {{ $summary := "" }}
+  {{/* Normalize items into a consistent structure */}}
+  {{ $items := slice }}
 
-      {{/* Role/title */}}
-      {{ with index . "role" }}{{ $role = strings.TrimSpace (printf "%v" .) }}{{ end }}
-      {{ if not $role }}{{ with index . "position" }}{{ $role = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
-      {{ if not $role }}{{ with index . "title" }}{{ $role = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+  {{ range $items_raw }}
+    {{ $role := "" }}
+    {{ $org := "" }}
+    {{ $location := "" }}
+    {{ $summary := "" }}
 
-      {{/* Org/company */}}
-      {{ with index . "org" }}{{ $org = strings.TrimSpace (printf "%v" .) }}{{ end }}
-      {{ if not $org }}{{ with index . "company_name" }}{{ $org = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
-      {{ if not $org }}{{ with index . "company" }}{{ $org = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+    {{/* Role/title */}}
+    {{ with index . "role" }}{{ $role = strings.TrimSpace (printf "%v" .) }}{{ end }}
+    {{ if not $role }}{{ with index . "position" }}{{ $role = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+    {{ if not $role }}{{ with index . "title" }}{{ $role = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
 
-      {{/* Location */}}
-      {{ with index . "location" }}{{ $location = strings.TrimSpace (printf "%v" .) }}{{ end }}
+    {{/* Org/company */}}
+    {{ with index . "org" }}{{ $org = strings.TrimSpace (printf "%v" .) }}{{ end }}
+    {{ if not $org }}{{ with index . "company_name" }}{{ $org = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+    {{ if not $org }}{{ with index . "company" }}{{ $org = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
 
-      {{/* Summary/description (markdown allowed) */}}
-      {{ with index . "summary" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}
-      {{ if not $summary }}{{ with index . "description" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+    {{/* Location */}}
+    {{ with index . "location" }}{{ $location = strings.TrimSpace (printf "%v" .) }}{{ end }}
 
-      {{/* Dates: support start/end and date_start/date_end */}}
-      {{ $startStr := "" }}
-      {{ $endStr := "" }}
-      {{ with index . "start" }}{{ $startStr = strings.TrimSpace (printf "%v" .) }}{{ end }}
-      {{ with index . "end" }}{{ $endStr = strings.TrimSpace (printf "%v" .) }}{{ end }}
-      {{ if not $startStr }}{{ with index . "date_start" }}{{ $startStr = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
-      {{ if not $endStr }}{{ with index . "date_end" }}{{ $endStr = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+    {{/* Summary/description (markdown allowed) */}}
+    {{ with index . "summary" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}
+    {{ if not $summary }}{{ with index . "description" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
 
-      {{ $start := time.AsTime $startStr }}
-      {{ $end := "" }}
-      {{ if $endStr }}
-        {{ $end = time.AsTime $endStr }}
-      {{ end }}
+    {{/* Dates: support start/end and date_start/date_end */}}
+    {{ $startStr := "" }}
+    {{ $endStr := "" }}
+    {{ with index . "start" }}{{ $startStr = strings.TrimSpace (printf "%v" .) }}{{ end }}
+    {{ with index . "end" }}{{ $endStr = strings.TrimSpace (printf "%v" .) }}{{ end }}
+    {{ if not $startStr }}{{ with index . "date_start" }}{{ $startStr = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
+    {{ if not $endStr }}{{ with index . "date_end" }}{{ $endStr = strings.TrimSpace (printf "%v" .) }}{{ end }}{{ end }}
 
-      {{/* Build display date range */}}
-      {{ $startLabel := "" }}
-      {{ $endLabel := "" }}
-
-      {{ if $start }}
-        {{ $startLabel = time.Format "Jan 2006" $start }}
-      {{ end }}
-
-      {{ if $end }}
-        {{ $endLabel = time.Format "Jan 2006" $end }}
-      {{ else }}
-        {{ $endLabel = (i18n "present" | default "Present") }}
-      {{ end }}
-
-      {{ $dateRange := "" }}
-      {{ if $startLabel }}
-        {{ $dateRange = printf "%s — %s" $startLabel $endLabel }}
-      {{ end }}
-
-      {{/* Add to normalized slice */}}
-      {{ $items = $items | append (dict
-        "role" $role
-        "org" $org
-        "location" $location
-        "summary" $summary
-        "start" $start
-        "end" $end
-        "dateRange" $dateRange
-      ) }}
+    {{ $start := time.AsTime $startStr }}
+    {{ $end := "" }}
+    {{ if $endStr }}
+      {{ $end = time.AsTime $endStr }}
     {{ end }}
 
-    {{/* Sort by start date descending (most recent first) */}}
-    {{ $items = sort $items "start" "desc" }}
+    {{/* Add to normalized slice */}}
+    {{ $items = $items | append (dict
+      "role" $role
+      "org" $org
+      "location" $location
+      "summary" $summary
+      "start" $start
+      "end" $end
+    ) }}
+  {{ end }}
 
-    <div class="relative">
-      <div class="border-l border-gray-200 dark:border-gray-700 ml-3">
+  {{/* Sort by start date descending (most recent first) */}}
+  {{ $items = sort $items "start" "desc" }}
 
-        {{ range $items }}
-          <div class="relative pl-8 pb-10">
+  <div class="relative">
+    {{/* Timeline line */}}
+    <div class="absolute left-4 sm:left-6 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary-500 via-primary-400 to-primary-600/50"></div>
 
-            {{/* Timeline dot */}}
-            <span class="absolute left-0 top-2 -ml-[7px] h-3.5 w-3.5 rounded-full bg-gray-900 dark:bg-white"></span>
+    <div class="space-y-8">
+      {{ range $items }}
+      <div class="group relative pl-12 sm:pl-16">
 
-            <div class="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-6 shadow-sm">
-              <div class="flex flex-col gap-1">
+        {{/* Timeline marker */}}
+        <div class="absolute left-0 sm:left-2 top-6 flex items-center justify-center">
+          <div class="relative">
+            <div class="absolute inset-0 w-8 h-8 bg-primary-500/30 rounded-full blur-md group-hover:bg-primary-500/50 transition-all duration-300"></div>
+            <div class="relative w-8 h-8 bg-white dark:bg-gray-900 border-2 border-primary-500 rounded-full flex items-center justify-center group-hover:border-primary-400 group-hover:scale-110 transition-all duration-300">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 256 256" class="w-4 h-4 text-primary-600 dark:text-primary-400"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"></path></svg>
+            </div>
+          </div>
+        </div>
 
-                {{ with index . "role" }}
-                  <h3 class="text-lg font-semibold text-gray-900 dark:text-white">
-                    {{ . }}
-                  </h3>
-                {{ end }}
-
-                {{ with index . "org" }}
-                  <p class="text-base text-gray-700 dark:text-gray-200">
-                    {{ . }}
-                  </p>
-                {{ end }}
-
-                {{ with index . "location" }}
-                  <p class="text-sm text-gray-500 dark:text-gray-400">
-                    {{ . }}
-                  </p>
-                {{ end }}
-
-                {{ with index . "dateRange" }}
-                  <p class="text-sm text-gray-500 dark:text-gray-400">
-                    {{ . }}
-                  </p>
-                {{ end }}
-
-              </div>
-
-              {{ with index . "summary" }}
-                <div class="prose prose-sm dark:prose-invert mt-4 max-w-none">
-                  {{ . | markdownify }}
-                </div>
+        {{/* Card */}}
+        <div class="relative bg-white dark:bg-white/[0.02] backdrop-blur-sm rounded-xl border border-gray-200 dark:border-white/[0.06] p-6 hover:bg-gray-50 dark:hover:bg-white/[0.04] hover:border-primary-300 dark:hover:border-primary-500/30 transition-all duration-300 group-hover:translate-x-1 shadow-sm dark:shadow-none">
+          <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                {{ .role }}
+              </h3>
+              <p class="text-primary-600 dark:text-primary-400 font-medium mt-1">
+                {{ .org }}
+              </p>
+              {{ with .location }}
+              <p class="text-sm text-gray-500 dark:text-gray-400">{{ . }}</p>
               {{ end }}
             </div>
 
+            <div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400 shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <time>
+                {{ .start | time.Format $date_format }} –
+                {{ if .end }}
+                  {{ .end | time.Format $date_format }}
+                {{ else }}
+                  <span class="text-primary-600 dark:text-primary-400 font-medium">{{ i18n "present" | default "Present" }}</span>
+                {{ end }}
+              </time>
+            </div>
           </div>
-        {{ end }}
 
+          {{ with .summary }}
+          <div class="prose dark:prose-invert max-w-none text-gray-600 dark:text-gray-400 leading-relaxed">
+            {{ . | emojify | $page.RenderString }}
+          </div>
+          {{ end }}
+        </div>
       </div>
+      {{ end }}
     </div>
-
   </div>
-</section>
+
+</div>
