@@ -190,7 +190,7 @@ sections:
       items:
     
         - name: "Advancing Reactivity and Selectivity of Organolithium Reagents with Non-Covalent Interactions"
-          description: Deutsche Forschungsgemeinschaft, № 577098559, 2026
+          description: Deutsche Forschungsgemeinschaft, № 577098559, 2026-2029
           status: active
           gradient: from-[#00A63E] to-[#0E3921]
           icon: custom/dfg_logo
