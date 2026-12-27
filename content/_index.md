@@ -55,17 +55,17 @@ sections:
       subtitle: Expanding the Frontiers of Organometallic Chemistry with Non-covalent Interactions
       items:
         - name: Organolithium Chemistry
-          description: "Steric repulsion, London dispersion and aggregation in the control of lithiation and halogen–lithium exchange"
+          description: "Steric repulsion, London dispersion and aggregation in the control of lithiation and halogen–lithium exchange; dearomatization with organolithium reagents"
           icon: custom/icon_Li
           gradient: from-[#00A63E] to-[#0E3921]
             
         - name: Heterocyclic Chemistry
-          description: "Transition-metal-free routes to fused nitrogen heterocycles by sterically and hydrogen-bond-assisted cyclization; dearomatization with organolithium reagents"
+          description: "Transition-metal-free routes to fused nitrogen heterocycles by sterically and hydrogen-bond-assisted cyclization"
           icon: custom/icon_N
           gradient: from-[#0039A6] to-[#0E1A39]
 
         - name: Pnictogen and Boron Chemistry
-          description: "Pnictine chalcogenides as NMR probes of hydrogen and halogen bonds; hydrogen-bond-assisted chalcogen transfer; towards σ-hole catalysis and boron-based hydrogen activation"
+          description: "Pnictine chalcogenides in hydrogen and halogen bonding; ion sponges"
           icon: custom/icon_P
           gradient: from-[#A42900] to-[#311204]
 
