@@ -89,15 +89,13 @@ sections:
       page_type: blog
       count: 3
       order: desc
+      archive:
+        text: See All News
     design:
       view: article-grid
       columns: 3
       spacing:
         padding: ["4rem", 0, 0, 0]
-    cta:
-      text: See More News
-      url: /news
-      icon: hero/arrow-right   
     
   - block: research-areas
     id: team
@@ -175,6 +173,8 @@ sections:
       count: 3                 # number of items to display
       sort_by: date            # sort by publication date
       sort_ascending: false    # newest first
+      archive:
+        text: See All Publications
     design:
       view: article-grid
       css_class: " "
