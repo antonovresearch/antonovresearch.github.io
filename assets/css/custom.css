@@ -43,6 +43,11 @@
   padding-bottom: 0;
 }
 
+#news .pb-5:has(> .mt-10),
+#publications .pb-5:has(> .mt-10) {
+  padding-bottom: 0;
+}
+
 /* Biography block on the homepage and CV page: no frame around the picture */
 .avatar-wrapper .avatar {
   padding: 0;
@@ -65,6 +70,33 @@
   outline: 2px solid currentColor;
   outline-offset: 4px;
   border-radius: 1rem;
+}
+
+/* Homepage: the headings of these sections get the size of the other section headings */
+#news .mb-6.text-3xl,
+#publications .mb-6.text-3xl,
+#contact ~ section h2 {
+  font-size: 1.875rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 40rem) {
+  #news .mb-6.text-3xl,
+  #publications .mb-6.text-3xl,
+  #contact ~ section h2 {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  #news .mb-6.text-3xl,
+  #publications .mb-6.text-3xl,
+  #contact ~ section h2 {
+    font-size: 3rem;
+    line-height: 1;
+  }
 }
 
 /* News and publications on the homepage: cards as wide as the research cards at every screen size */

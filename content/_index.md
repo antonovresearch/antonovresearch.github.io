@@ -6,6 +6,7 @@ date: 2022-10-24
 type: landing
 
 design:
+  # The gap between two sections is the top padding of the lower one (4rem); only the last section has a bottom padding
   # Default section spacing
   spacing: '6rem'
 
@@ -79,7 +80,7 @@ sections:
       layout: cards
       css_class: " "
       spacing:
-        padding: ["4rem", 0, "4rem", 0]
+        padding: ["4rem", 0, 0, 0]
     
   - block: collection
     id: news
@@ -92,7 +93,7 @@ sections:
       view: article-grid
       columns: 3
       spacing:
-        padding: ["4rem", 0, "4rem", 0]
+        padding: ["4rem", 0, 0, 0]
     cta:
       text: See More News
       url: /news
@@ -160,7 +161,7 @@ sections:
       show_interests: true
       show_social: true
       spacing:
-        padding: ["0", "0", "4rem", "0"]
+        padding: ["0", "0", "0", "0"]
     
   - block: collection
     id: publications
@@ -178,7 +179,7 @@ sections:
       css_class: " "
       columns: 3
       spacing:
-        padding: ["4rem", 0, "4rem", 0]
+        padding: ["4rem", 0, 0, 0]
         
         
   - block: research-areas
@@ -215,7 +216,7 @@ sections:
       show_logo: true        
       css_class: " "
       spacing:
-        padding: ["4rem", 0, "4rem", 0]
+        padding: ["4rem", 0, 0, 0]
 
     
   - block: research-areas
@@ -251,7 +252,7 @@ sections:
       show_logo: true        
       css_class: " "
       spacing:
-        padding: ["4rem", 0, "4rem", 0]
+        padding: ["4rem", 0, 0, 0]
       
   - block: contact-info
     id: contact
@@ -287,7 +288,7 @@ sections:
     design:
       css_class: " "
       spacing:
-        padding: ["4rem", 0, "4rem", 0]
+        padding: ["4rem", 0, 0, 0]
 
   - block: cta-card
     content:
