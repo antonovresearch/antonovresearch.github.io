@@ -54,25 +54,21 @@ sections:
         💰 **Non-covalent interactions with charge relay**  
         Russian Science Foundation, № 23-13-00095  
         PI: Prof. Peter Tolstoy  
-        Personal share: 30%  
-        2023–2025
+        2023–2027
 
         💰 **Spectral diagnostics of non-covalent interactions**  
         Russian Science Foundation, № 18-13-00050  
         PI: Prof. Peter Tolstoy  
-        Personal share: 30%  
         2020–2022
 
         💰 **Media effects on proton position in hydrogen bond: local field and specific solvation**  
         Russian Foundation for Basic Research, № 20-03-00231 A  
         PI: Prof. Peter Tolstoy  
-        Personal share: 30%  
         2020–2022
 
         💰 **Organic superbases derived from azine systems**  
         Russian Foundation for Basic Research, № 14-03-00010 A  
         PI: Prof. Alexander Pozharskii  
-        Personal share: 10%  
         2014–2016
     design:
       columns: "1"
