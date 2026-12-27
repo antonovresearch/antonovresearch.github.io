@@ -9,6 +9,7 @@ design:
 
 sections:
   - block: markdown
+    id: research-funding
     content:
       title: Research Funding
       text: |
@@ -47,6 +48,7 @@ sections:
         padding: ["1rem", "0", "1rem", "0"]
 
   - block: markdown
+    id: collaboration-funding
     content:
       text: |
         ## Funding as Collaboration Partner
