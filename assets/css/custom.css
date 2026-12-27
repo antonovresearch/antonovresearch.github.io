@@ -4,6 +4,30 @@
   color: #fff;
 }
 
+/* Hero: space above and below the text */
+#about .pt-14 {
+  padding-top: 0;
+}
+
+#about .max-w-2xl.py-32 {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+@media (min-width: 40rem) {
+  #about .max-w-2xl.py-32 {
+    padding-top: 9.375rem;
+    padding-bottom: 9.375rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  #about .max-w-2xl.py-32 {
+    padding-top: 10.75rem;
+    padding-bottom: 10.75rem;
+  }
+}
+
 /* Join and How to Apply cards: white text on dark green in the dark theme */
 .dark [data-block-type="cta-card"] .font-light {
   color: #fff;

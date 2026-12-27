@@ -30,6 +30,9 @@ sections:
     design:
       # For full-screen, add `min-h-screen` below
       css_class: ""
+      # The space above and below the text is set in assets/css/custom.css
+      spacing:
+        padding: [0, 0, 0, 0]
       background:
         image:
           filename: hero-bg.jpg
