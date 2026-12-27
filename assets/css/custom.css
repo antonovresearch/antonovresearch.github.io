@@ -43,6 +43,11 @@
   padding-bottom: 0;
 }
 
+#news .pb-5:has(> .mt-10),
+#publications .pb-5:has(> .mt-10) {
+  padding-bottom: 0;
+}
+
 /* Biography block on the homepage and CV page: no frame around the picture */
 .avatar-wrapper .avatar {
   padding: 0;
