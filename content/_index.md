@@ -83,11 +83,11 @@ sections:
     content:
       title: Lab News & Updates
       page_type: blog
-      count: 4
+      count: 3
       order: desc
     design:
       view: article-grid
-      columns: 2
+      columns: 3
       spacing:
         padding: ["4rem", 0, "4rem", 0]
     cta:
@@ -167,13 +167,13 @@ sections:
         folders:
           - publications
       # don't need featured_only, we pick latest automatically
-      count: 4                 # number of items to display
+      count: 3                 # number of items to display
       sort_by: date            # sort by publication date
       sort_ascending: false    # newest first
     design:
       view: article-grid
       css_class: " "
-      columns: 2
+      columns: 3
       spacing:
         padding: ["4rem", 0, "4rem", 0]
         
