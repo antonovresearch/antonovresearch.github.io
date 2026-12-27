@@ -67,6 +67,33 @@
   border-radius: 1rem;
 }
 
+/* Homepage: the headings of these sections get the size of the other section headings */
+#news .mb-6.text-3xl,
+#publications .mb-6.text-3xl,
+#contact ~ section h2 {
+  font-size: 1.875rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 40rem) {
+  #news .mb-6.text-3xl,
+  #publications .mb-6.text-3xl,
+  #contact ~ section h2 {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  #news .mb-6.text-3xl,
+  #publications .mb-6.text-3xl,
+  #contact ~ section h2 {
+    font-size: 3rem;
+    line-height: 1;
+  }
+}
+
 /* News and publications on the homepage: cards as wide as the research cards at every screen size */
 #news .px-6:has(> .max-w-screen-lg),
 #publications .px-6:has(> .max-w-screen-lg) {
