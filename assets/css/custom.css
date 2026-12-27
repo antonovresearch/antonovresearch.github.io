@@ -43,6 +43,14 @@
   border-radius: 1rem;
 }
 
+/* News and publications on the homepage: three cards side by side are too narrow for long titles on tablets */
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  #news .md\:grid-cols-3,
+  #publications .md\:grid-cols-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Pictures of papers on the research area pages: white background in both themes */
 .paper-figure > a {
   display: block;
