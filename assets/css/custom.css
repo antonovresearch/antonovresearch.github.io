@@ -232,3 +232,13 @@
     font-size: 3rem;
   }
 }
+
+/* Open Positions page: the text is as wide as the green card below it (72rem, plus the side padding) */
+#join > .max-w-prose {
+  max-width: 75rem;
+}
+
+#join .prose {
+  width: 100%;
+  max-width: none;
+}
