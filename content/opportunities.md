@@ -30,11 +30,21 @@ sections:
 
         ## What students have done with us
 
-        {{< paper-figure "29" >}}
+        Bachelor and master students publish papers with us and present their results at conferences.
 
-        - **Stepan Meshalkin**, then a bachelor student, is the first author of the paper shown above on the buttressing effect in halogen–lithium exchange ([*Chem. Eur. J.* **2024**](/publications/29/)).
-        - **Benjamin Begović**, bachelor student in Regensburg, is a co-author of our paper on the dearomatization of pyridines ([*J. Org. Chem.* **2026**](/publications/38/)).
-        - **Maksim Kruglov** and **Stepan Galiakhmetov**, master and bachelor students, presented their projects at the [NCI-2026 symposium](/blog/nci2026/).
+        ### Publications
+
+        - **Artyom Yakubenko** published six papers with us during his bachelor studies, three of them as first author: [*Synthesis* **2020**](/publications/12/), [*Organometallics* **2021**](/publications/20/), [*Phys. Chem. Chem. Phys.* **2022**](/publications/21/), [*Organometallics* **2022**](/publications/24/), [*Org. Lett.* **2023**](/publications/26/) and [*Chem. Eur. J.* **2023**](/publications/27/). He is now a PhD student with Prof. Jose Goicoechea at Indiana University Bloomington.
+        - **Stepan Meshalkin** published two papers with us during his bachelor studies, one of them as first author: [*Chem. Eur. J.* **2024**](/publications/29/) and [*J. Org. Chem.* **2025**](/publications/34/). He is now a master student with Prof. Elena Tupikina at Saint Petersburg University.
+        - **Benjamin Begović**, bachelor student in Regensburg, is a co-author of [*J. Org. Chem.* **2026**](/publications/38/).
+        - **Maksim Kruglov**, master student, is a co-author of [*Org. Chem. Front.* **2026**](/publications/37/).
+
+        ### Conferences
+
+        Two students presented their projects at the [NCI-2026 symposium](/blog/nci2026/) in Saint Petersburg:
+
+        - **Maksim Kruglov**, master student: synthesis of indoles with organolithium reagents
+        - **Stepan Galiakhmetov**, bachelor student: enhancing the σ-holes of phosphine chalcogenides
     design:
       columns: "1"
       spacing:
