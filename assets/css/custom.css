@@ -214,3 +214,21 @@
   margin-top: 1rem;
   margin-bottom: 1.25rem;
 }
+
+/* Pages made of text, such as Funding: the page title is larger than the subheadings below it */
+.mb-6.text-3xl:has(+ .prose) {
+  line-height: 1.2;
+  text-align: center;
+}
+
+@media (min-width: 40rem) {
+  .mb-6.text-3xl:has(+ .prose) {
+    font-size: 2.25rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .mb-6.text-3xl:has(+ .prose) {
+    font-size: 3rem;
+  }
+}
