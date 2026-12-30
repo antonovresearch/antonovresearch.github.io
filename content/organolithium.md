@@ -9,6 +9,7 @@ design:
 
 sections:
   - block: markdown
+    id: organolithium-research
     content:
       title: Organolithium Chemistry
       text: |

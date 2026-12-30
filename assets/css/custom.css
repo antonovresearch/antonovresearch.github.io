@@ -194,7 +194,7 @@
 .paper-figure > a {
   display: block;
   width: fit-content;
-  max-width: 100%;
+  max-width: min(100%, 46rem);
   margin: 0 auto;
   padding: 0.75rem;
   background: #fff;
@@ -233,12 +233,12 @@
   }
 }
 
-/* Open Positions, Funding and Teaching pages: the text is as wide as the green card on Open Positions (72rem, plus the side padding) */
-:is(#join, #research-funding, #collaboration-funding, #teaching-activities) > .max-w-prose {
+/* Open Positions, Funding, Teaching and research area pages: the text is as wide as the green card on Open Positions (72rem, plus the side padding) */
+:is(#join, #research-funding, #collaboration-funding, #teaching-activities, #organolithium-research, #heterocycles-research, #pnictogen-boron-research) > .max-w-prose {
   max-width: 75rem;
 }
 
-:is(#join, #research-funding, #collaboration-funding, #teaching-activities) .prose {
+:is(#join, #research-funding, #collaboration-funding, #teaching-activities, #organolithium-research, #heterocycles-research, #pnictogen-boron-research) .prose {
   width: 100%;
   max-width: none;
 }

@@ -9,6 +9,7 @@ design:
 
 sections:
   - block: markdown
+    id: pnictogen-boron-research
     content:
       title: Pnictogen and Boron Chemistry
       text: |

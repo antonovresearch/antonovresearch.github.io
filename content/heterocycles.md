@@ -9,6 +9,7 @@ design:
 
 sections:
   - block: markdown
+    id: heterocycles-research
     content:
       title: Heterocyclic Chemistry
       text: |
