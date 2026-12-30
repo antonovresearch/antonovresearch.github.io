@@ -242,3 +242,31 @@
   width: 100%;
   max-width: none;
 }
+
+/* Pages of individual papers (the only pages with an Abstract / Publication table): as wide as the Teaching page, without the theme's empty side columns */
+.page-body > :has(> article > main > .grid.max-w-prose) {
+  max-width: 75rem;
+}
+
+:has(> article > main > .grid.max-w-prose) > .hb-toc {
+  display: none;
+}
+
+@media (min-width: 64rem) {
+  /* below this width the same element is the phone menu */
+  :has(> article > main > .grid.max-w-prose) > .hb-sidebar-container {
+    display: none;
+  }
+}
+
+main:has(> .grid.max-w-prose) {
+  max-width: none;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+main > .grid.max-w-prose,
+main:has(> .grid.max-w-prose) > .prose,
+main:has(> .grid.max-w-prose) > .prose > .max-w-prose {
+  max-width: none;
+}
